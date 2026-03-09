@@ -55,7 +55,7 @@ def setup_tables_and_data():
                     );
                 """)
                 print("✅ Tables 'participants' and 'test_scores' created successfully.")
-
+                print(cur.fetchall())
                 # 2. Insert Data into participants and return IDs
                 print("Inserting sample data into participants...")
                 # We use RETURNING id so we can immediately use those IDs for the test_scores foreign keys
